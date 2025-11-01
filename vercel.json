@@ -1,0 +1,9 @@
+{
+  "redirects": [
+    {
+      "source": "/(.*)",
+      "destination": "https://homeless-margalo-ayushmaan-personal-109aa799.koyeb.app/$1",
+      "permanent": true
+    }
+  ]
+}
